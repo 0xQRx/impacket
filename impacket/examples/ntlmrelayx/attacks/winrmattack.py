@@ -247,7 +247,7 @@ class WinRMShell(cmd.Cmd):
         return True
 
 class WINRMAttack(ProtocolAttack):
-    PLUGIN_NAMES = ["WINRMS"]
+    PLUGIN_NAMES = ["WINRM", "WINRMS"]
 
     def __init__(self, config, WINRMClient, username, target=None, relay_client=None):
         ProtocolAttack.__init__(self, config, WINRMClient, username, target, relay_client)
